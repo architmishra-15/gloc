@@ -26,7 +26,7 @@ FLAGS:
 
 You can also run `gloc --help` to get a list of all of the available commands.
 
-[!img](./asset/Screenshot (145).png)
+![Screenshot](./asset/Screenshot%20(145).png)
 
 ## Installation -
 You can either -
